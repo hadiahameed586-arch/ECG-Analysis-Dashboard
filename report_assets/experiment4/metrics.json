@@ -1,0 +1,36 @@
+{
+  "metrics": {
+    "sd1_ms": 11.418318942330494,
+    "sd2_ms": 39.51864787031205,
+    "sd1_sd2_ratio": 0.2889349600168983,
+    "triangular_index": 6.530612244897959,
+    "skewness": -0.015186080426301582,
+    "kurtosis": -0.7605647688046844,
+    "approximate_entropy": 1.2098198524933728,
+    "sample_entropy": 1.7086928705294415,
+    "rr_count": 320,
+    "mean_rr_ms": 822.824137015967,
+    "std_rr_ms": 29.086951859609684
+  },
+  "time_metrics": {
+    "mean_rr_ms": 822.824137015967,
+    "mean_hr_bpm": 72.91959156375074,
+    "sdnn_ms": 29.086951859609684,
+    "rmssd_ms": 16.12280993686877,
+    "nn50": 0,
+    "pnn50_percent": 0.0,
+    "min_rr_ms": 760.6606662646352,
+    "max_rr_ms": 885.3582534593244,
+    "rr_count": 320
+  },
+  "paths": {
+    "workflow_figure": "C:\\Users\\hp\\Desktop\\AI OEL Python\\report_assets\\experiment4\\workflow_overview.png",
+    "poincare_figure": "C:\\Users\\hp\\Desktop\\AI OEL Python\\report_assets\\experiment4\\poincare_plot.png",
+    "histogram_figure": "C:\\Users\\hp\\Desktop\\AI OEL Python\\report_assets\\experiment4\\rr_histogram.png",
+    "trend_figure": "C:\\Users\\hp\\Desktop\\AI OEL Python\\report_assets\\experiment4\\rr_trend.png",
+    "boxplot_figure": "C:\\Users\\hp\\Desktop\\AI OEL Python\\report_assets\\experiment4\\rr_boxplot.png",
+    "csv_path": "C:\\Users\\hp\\Desktop\\AI OEL Python\\report_assets\\experiment4\\rr_intervals_sample.csv",
+    "html_path": "C:\\Users\\hp\\Desktop\\AI OEL Python\\Experiment4_General_Nonlinear_HRV_Interactive_Report.html"
+  },
+  "report_note": "Figures are generated from a representative cleaned RR interval sequence for educational demonstration of non-linear and statistical HRV analysis."
+}
