@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ECG and HRV Intelligence Dashboard
 
 This project is a complete Python dashboard for an open-ended biomedical signal processing lab. It analyzes real ECG data, detects R-peaks using a Pan-Tompkins style workflow, and computes HRV metrics across time, frequency, and non-linear domains.
@@ -57,3 +58,6 @@ src/
 - PhysioNet loading needs internet the first time a record is fetched.
 - If you already have your own ECG CSV, upload it from the sidebar.
 - The implementation is educational and presentation-friendly, while still using realistic signal-processing steps.
+=======
+# ECG-Analysis-Dashboard
+>>>>>>> 650102db77d32ce342ef9a3f1860ce382b9acff2
